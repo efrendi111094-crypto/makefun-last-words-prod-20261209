@@ -17,7 +17,7 @@ import os
 # characters per the gate.
 LINE = (
     "Don't worry \u2014 I tested it in production, on a Friday, "
-    "right before logging off."
+    "right before logging off for the weekend."
 )
 
 
